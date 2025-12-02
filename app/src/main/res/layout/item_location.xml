@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingHorizontal="20dp"
+    android:paddingVertical="20dp"
+    android:background="@drawable/bg_nothing_card"
+    android:gravity="center_vertical"
+    android:layout_marginBottom="8dp">
+
+    <!-- 1. Leading Icon (Pin Lokasi Merah) -->
+    <ImageView
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:src="@android:drawable/ic_menu_myplaces"
+        android:layout_marginEnd="16dp"
+        android:contentDescription="Location Pin"
+        app:tint="@color/nothing_red"/>
+
+    <!-- 2. Informasi Teks -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- Nama Wilayah (Putih, Monospace, Kapital) -->
+        <TextView
+            android:id="@+id/tvName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="JAKARTA SELATAN"
+            android:textSize="15sp"
+            android:fontFamily="monospace"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:textColor="@color/nothing_white"
+            android:ellipsize="end"
+            android:maxLines="1"/>
+
+        <!-- Kode Wilayah (Abu-abu) - Opsional jika adapter mengirim data ini -->
+        <TextView
+            android:id="@+id/tvCode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CODE: 31.71.03"
+            android:textSize="11sp"
+            android:fontFamily="monospace"
+            android:textColor="@color/nothing_gray_text"
+            android:layout_marginTop="4dp"
+            android:visibility="visible"/>
+    </LinearLayout>
+
+    <!-- 3. Trailing Icon (Panah Kanan) -->
+    <ImageView
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:src="@android:drawable/ic_media_play"
+        android:contentDescription="Arrow"
+        app:tint="@color/nothing_gray_text"
+        android:alpha="0.7"/>
+
+</LinearLayout>
